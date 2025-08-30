@@ -4,8 +4,8 @@ import { TasksService } from '../taks.service';
 
 @Component({
   selector: 'add-task',
-  standalone: true,
-  imports: [FormsModule],
+  standalone: false,
+  // imports: [],
   templateUrl: './add-task.component.html',
   styleUrl: './add-task.component.css',
 })
