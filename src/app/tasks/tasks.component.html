@@ -1,0 +1,25 @@
+@if(showAddTask) {
+<add-task (dismissDialog)="onAddTaskToggle()" [userId]="id" />
+}
+
+<section id="tasks">
+  <header>
+    <h2>{{ userName }}'s Tasks</h2>
+    <menu>
+      <button (click)="onAddTaskToggle()">Add Tasks</button>
+    </menu>
+  </header>
+
+  <ul>
+    @for (task of userTasks; track task.id) {
+    <li>
+      <app-task
+        [id]="task.id"
+        [title]="task.title"
+        [dueDate]="task.dueDate"
+        [summary]="task.summary"
+      />
+    </li>
+    }
+  </ul>
+</section>
